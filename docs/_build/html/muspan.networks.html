@@ -482,7 +482,11 @@ document.write(`
 <li class="toctree-l2"><a class="reference internal" href="generated/muspan.networks.gamma_index.html">gamma_index</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generated/muspan.networks.node_degree.html">node_degree</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generated/muspan.networks.community_detection.html">community_detection</a></li>
+<li class="toctree-l2"><a class="reference internal" href="generated/muspan.networks.compact_volume_partition.html">compact_volume_partition</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generated/muspan.networks.network_distance.html">network_distance</a></li>
+<li class="toctree-l2"><a class="reference internal" href="generated/muspan.networks.helpers.filter_network_to_included_regions.html">filter_network_to_included_regions</a></li>
+<li class="toctree-l2"><a class="reference internal" href="generated/muspan.networks.helpers.get_network_from_domain.html">get_network_from_domain</a></li>
+<li class="toctree-l2"><a class="reference internal" href="generated/muspan.networks.helpers.network_object_to_object_distance.html">network_object_to_object_distance</a></li>
 </ul>
 </details></li>
 <li class="toctree-l1"><a class="reference internal" href="muspan.query.html">muspan.query</a></li>
@@ -603,7 +607,7 @@ document.write(`
 <div class="pst-scrollable-table-container"><table class="autosummary longtable table autosummary">
 <tbody>
 <tr class="row-odd"><td><p><a class="reference internal" href="generated/muspan.networks.adjacency_permutation_test.html#muspan.networks.adjacency_permutation_test" title="muspan.networks.adjacency_permutation_test"><code class="xref py py-obj docutils literal notranslate"><span class="pre">adjacency_permutation_test</span></code></a></p></td>
-<td><p>Test the correlation between adjacency labels in a network, also referred to as neighbourhood enrichment.</p></td>
+<td><p>Test the correlation between adjacent labels in a network, also sometimes referred to as &quot;neighbourhood enrichment analysis&quot;.</p></td>
 </tr>
 </tbody>
 </table>
@@ -635,11 +639,14 @@ document.write(`
 </tbody>
 </table>
 </div>
-<p class="rubric">Network clustering</p>
+<p class="rubric">Node clustering</p>
 <div class="pst-scrollable-table-container"><table class="autosummary longtable table autosummary">
 <tbody>
 <tr class="row-odd"><td><p><a class="reference internal" href="generated/muspan.networks.community_detection.html#muspan.networks.community_detection" title="muspan.networks.community_detection"><code class="xref py py-obj docutils literal notranslate"><span class="pre">community_detection</span></code></a></p></td>
 <td><p>Community detection on a provided network.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/muspan.networks.compact_volume_partition.html#muspan.networks.compact_volume_partition" title="muspan.networks.compact_volume_partition"><code class="xref py py-obj docutils literal notranslate"><span class="pre">compact_volume_partition</span></code></a></p></td>
+<td><p>A compact and volume-balanced partitioning algorithm for spatial networks with edge distances.</p></td>
 </tr>
 </tbody>
 </table>
@@ -649,6 +656,21 @@ document.write(`
 <tbody>
 <tr class="row-odd"><td><p><a class="reference internal" href="generated/muspan.networks.network_distance.html#muspan.networks.network_distance" title="muspan.networks.network_distance"><code class="xref py py-obj docutils literal notranslate"><span class="pre">network_distance</span></code></a></p></td>
 <td><p>Calculate the distance between two networks providing a quantitative measure of the similarity between them.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="rubric">Network helper functions</p>
+<div class="pst-scrollable-table-container"><table class="autosummary longtable table autosummary">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/muspan.networks.helpers.filter_network_to_included_regions.html#muspan.networks.helpers.filter_network_to_included_regions" title="muspan.networks.helpers.filter_network_to_included_regions"><code class="xref py py-obj docutils literal notranslate"><span class="pre">helpers.filter_network_to_included_regions</span></code></a></p></td>
+<td><p>Filter a spatial network to retain only nodes and edges within specified spatial regions.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/muspan.networks.helpers.get_network_from_domain.html#muspan.networks.helpers.get_network_from_domain" title="muspan.networks.helpers.get_network_from_domain"><code class="xref py py-obj docutils literal notranslate"><span class="pre">helpers.get_network_from_domain</span></code></a></p></td>
+<td><p>Returns the network object corresponding to the specified network name from a muspan domain object.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/muspan.networks.helpers.network_object_to_object_distance.html#muspan.networks.helpers.network_object_to_object_distance" title="muspan.networks.helpers.network_object_to_object_distance"><code class="xref py py-obj docutils literal notranslate"><span class="pre">helpers.network_object_to_object_distance</span></code></a></p></td>
+<td><p>Computes the shortest path distances between all pairs of objects in two populations in a network.</p></td>
 </tr>
 </tbody>
 </table>

@@ -73,7 +73,7 @@
     <script src="../_static/carousel_autoplay.js?v=a4b85356"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="getis_ord" href="muspan.spatial_statistics.getis_ord.html" />
+    <link rel="next" title="network_cross_pair_correlation_function" href="muspan.spatial_statistics.network_cross_pair_correlation_function.html" />
     <link rel="prev" title="topographical_correlation_map" href="muspan.spatial_statistics.topographical_correlation_map.html" />
     
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
@@ -483,6 +483,9 @@ document.write(`
 <li class="toctree-l2"><a class="reference internal" href="muspan.spatial_statistics.spherical_contact_distribution.html">spherical_contact_distribution</a></li>
 <li class="toctree-l2"><a class="reference internal" href="muspan.spatial_statistics.topographical_correlation_map.html">topographical_correlation_map</a></li>
 <li class="toctree-l2 current active"><a class="current reference internal" href="#">weighted_pair_correlation_function</a></li>
+<li class="toctree-l2"><a class="reference internal" href="muspan.spatial_statistics.network_cross_pair_correlation_function.html">network_cross_pair_correlation_function</a></li>
+<li class="toctree-l2"><a class="reference internal" href="muspan.spatial_statistics.network_weighted_pair_correlation_function.html">network_weighted_pair_correlation_function</a></li>
+<li class="toctree-l2"><a class="reference internal" href="muspan.spatial_statistics.network_dual_weighted_pair_correlation_function.html">network_dual_weighted_pair_correlation_function</a></li>
 <li class="toctree-l2"><a class="reference internal" href="muspan.spatial_statistics.getis_ord.html">getis_ord</a></li>
 <li class="toctree-l2"><a class="reference internal" href="muspan.spatial_statistics.morans_i.html">morans_i</a></li>
 </ul>
@@ -624,27 +627,11 @@ Note that if there are multiple disjoint boundary regions, the distance between 
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><dl class="simple">
+<dt><strong>target_marks_B</strong><span class="classifier">numpy.ndarray</span></dt><dd><p>The target values for the continous marks associated with population B at which the pair correlation function was computed.</p>
+</dd>
 <dt><strong>radii_inner</strong><span class="classifier">ndarray</span></dt><dd><p>The inner radii of the annuli.</p>
 </dd>
-<dt><strong>weighted_PCF_A_to_B</strong><span class="classifier">ndarray</span></dt><dd><p>The pair correlation function values.</p>
-</dd>
-<dt><strong>marks</strong><span class="classifier">ndarray, optional output</span></dt><dd><p>The marks associated with the objects in population (if return_marks_of_B is True).</p>
-</dd>
-</dl>
-</dd>
-<dt class="field-odd">Raises<span class="colon">:</span></dt>
-<dd class="field-odd"><dl class="simple">
-<dt>ValueError</dt><dd><p>If the query provided for population_A is not of the correct type.</p>
-</dd>
-<dt>ValueError</dt><dd><p>If the query provided for population_B is not of the correct type.</p>
-</dd>
-<dt>ValueError</dt><dd><p>If the query provided for include_boundaries is not of the correct type.</p>
-</dd>
-<dt>ValueError</dt><dd><p>If the query provided for exclude_boundaries is not of the correct type.</p>
-</dd>
-<dt>ValueError</dt><dd><p>If the label referred to by mark_pop_B is not a continuous label.</p>
-</dd>
-<dt>NotImplementedError</dt><dd><p>If remain_within_connected_component is True.</p>
+<dt><strong>weighted_correlation</strong><span class="classifier">ndarray</span></dt><dd><p>The values of the pair correlation function at the corresponding radii and target marker values. Shape is (len(target_marks_B), len(radii)).</p>
 </dd>
 </dl>
 </dd>

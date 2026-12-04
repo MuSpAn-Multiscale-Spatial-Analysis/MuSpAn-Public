@@ -73,7 +73,7 @@
     <script src="../_static/carousel_autoplay.js?v=a4b85356"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="network_distance" href="muspan.networks.network_distance.html" />
+    <link rel="next" title="compact_volume_partition" href="muspan.networks.compact_volume_partition.html" />
     <link rel="prev" title="node_degree" href="muspan.networks.node_degree.html" />
     
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
@@ -486,7 +486,11 @@ document.write(`
 <li class="toctree-l2"><a class="reference internal" href="muspan.networks.gamma_index.html">gamma_index</a></li>
 <li class="toctree-l2"><a class="reference internal" href="muspan.networks.node_degree.html">node_degree</a></li>
 <li class="toctree-l2 current active"><a class="current reference internal" href="#">community_detection</a></li>
+<li class="toctree-l2"><a class="reference internal" href="muspan.networks.compact_volume_partition.html">compact_volume_partition</a></li>
 <li class="toctree-l2"><a class="reference internal" href="muspan.networks.network_distance.html">network_distance</a></li>
+<li class="toctree-l2"><a class="reference internal" href="muspan.networks.helpers.filter_network_to_included_regions.html">filter_network_to_included_regions</a></li>
+<li class="toctree-l2"><a class="reference internal" href="muspan.networks.helpers.get_network_from_domain.html">get_network_from_domain</a></li>
+<li class="toctree-l2"><a class="reference internal" href="muspan.networks.helpers.network_object_to_object_distance.html">network_object_to_object_distance</a></li>
 </ul>
 </details></li>
 <li class="toctree-l1"><a class="reference internal" href="../muspan.query.html">muspan.query</a></li>
@@ -606,7 +610,7 @@ The function will also add the community labels to the objects in the domain.</p
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><dl class="simple">
-<dt>dict</dt><dd><p>A dictionary where keys are community indices and values are lists of node indices in each community.</p>
+<dt>community_dictionary</dt><dd><p>A dictionary where keys are object ids and values are the community classification.</p>
 </dd>
 </dl>
 </dd>

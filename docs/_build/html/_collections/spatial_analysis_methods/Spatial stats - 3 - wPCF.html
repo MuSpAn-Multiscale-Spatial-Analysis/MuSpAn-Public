@@ -687,7 +687,7 @@ document.write(`
 <span class="c1"># - max_R: the maximum radius to consider for the wPCF</span>
 <span class="c1"># - annulus_step: the step size for the annulus radii</span>
 <span class="c1"># - annulus_width: the width of each annulus</span>
-<span class="n">radii</span><span class="p">,</span> <span class="n">wPCF</span> <span class="o">=</span> <span class="n">ms</span><span class="o">.</span><span class="n">spatial_statistics</span><span class="o">.</span><span class="n">weighted_pair_correlation_function</span><span class="p">(</span>
+<span class="n">target_marks</span><span class="p">,</span> <span class="n">radii</span><span class="p">,</span> <span class="n">wPCF</span> <span class="o">=</span> <span class="n">ms</span><span class="o">.</span><span class="n">spatial_statistics</span><span class="o">.</span><span class="n">weighted_pair_correlation_function</span><span class="p">(</span>
     <span class="n">domain</span><span class="p">,</span> <span class="n">popA</span><span class="p">,</span> <span class="n">popB</span><span class="p">,</span> <span class="n">mark_pop_B</span><span class="o">=</span><span class="s1">&#39;Mark&#39;</span><span class="p">,</span> <span class="n">max_R</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">annulus_step</span><span class="o">=</span><span class="mf">0.1</span><span class="p">,</span> <span class="n">annulus_width</span><span class="o">=</span><span class="mf">0.15</span>
 <span class="p">)</span>
 </pre></div>
@@ -711,7 +711,7 @@ document.write(`
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-[&lt;matplotlib.lines.Line2D at 0x14356e480&gt;]
+[&lt;matplotlib.lines.Line2D at 0x30c4aa750&gt;]
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">

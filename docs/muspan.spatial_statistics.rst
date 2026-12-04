@@ -9,7 +9,7 @@ muspan.spatial\_statistics
 The muspan.spatial_statistics module provides tools for spatial statistics of point patterns. This module includes the following submodules:
 
 
-.. rubric:: Pair-wise statistics
+.. rubric:: Pair-wise spatial statistics
 
 .. autosummary::
    :toctree: generated/
@@ -28,6 +28,17 @@ The muspan.spatial_statistics module provides tools for spatial statistics of po
    weighted_pair_correlation_function
 
 
+.. rubric:: Network-based pair-wise spatial statistics
+
+.. autosummary::
+   :toctree: generated/
+   :template: custom-function-template.rst
+   :nosignatures:
+
+   network_cross_pair_correlation_function
+   network_weighted_pair_correlation_function
+   network_dual_weighted_pair_correlation_function
+
 .. rubric:: Spatial Autocorrelation and LISAs
 
 .. autosummary::
@@ -37,6 +48,7 @@ The muspan.spatial_statistics module provides tools for spatial statistics of po
 
    getis_ord
    morans_i
+
 
 
 

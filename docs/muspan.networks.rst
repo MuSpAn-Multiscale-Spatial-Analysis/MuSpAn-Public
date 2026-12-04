@@ -62,7 +62,7 @@ The muspan.networks module provides tools for working with networks in the MuSpA
    node_degree
 
 
-.. rubric:: Network clustering
+.. rubric:: Node clustering
 
 
 .. autosummary::
@@ -71,6 +71,7 @@ The muspan.networks module provides tools for working with networks in the MuSpA
    :nosignatures:
 
    community_detection
+   compact_volume_partition
 
 
 .. rubric:: Network comparison methods
@@ -81,3 +82,14 @@ The muspan.networks module provides tools for working with networks in the MuSpA
    :nosignatures:
 
    network_distance
+
+.. rubric:: Network helper functions
+
+.. autosummary::
+   :toctree: generated/
+   :template: custom-function-template.rst
+   :nosignatures:
+
+   helpers.filter_network_to_included_regions
+   helpers.get_network_from_domain
+   helpers.network_object_to_object_distance

@@ -481,6 +481,9 @@ document.write(`
 <li class="toctree-l2"><a class="reference internal" href="generated/muspan.spatial_statistics.spherical_contact_distribution.html">spherical_contact_distribution</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generated/muspan.spatial_statistics.topographical_correlation_map.html">topographical_correlation_map</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generated/muspan.spatial_statistics.weighted_pair_correlation_function.html">weighted_pair_correlation_function</a></li>
+<li class="toctree-l2"><a class="reference internal" href="generated/muspan.spatial_statistics.network_cross_pair_correlation_function.html">network_cross_pair_correlation_function</a></li>
+<li class="toctree-l2"><a class="reference internal" href="generated/muspan.spatial_statistics.network_weighted_pair_correlation_function.html">network_weighted_pair_correlation_function</a></li>
+<li class="toctree-l2"><a class="reference internal" href="generated/muspan.spatial_statistics.network_dual_weighted_pair_correlation_function.html">network_dual_weighted_pair_correlation_function</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generated/muspan.spatial_statistics.getis_ord.html">getis_ord</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generated/muspan.spatial_statistics.morans_i.html">morans_i</a></li>
 </ul>
@@ -566,7 +569,7 @@ document.write(`
   <section id="muspan-spatial-statistics">
 <span id="spatial-statistics"></span><h1>muspan.spatial_statistics<a class="headerlink" href="#muspan-spatial-statistics" title="Link to this heading">#</a></h1>
 <p>The muspan.spatial_statistics module provides tools for spatial statistics of point patterns. This module includes the following submodules:</p>
-<p class="rubric">Pair-wise statistics</p>
+<p class="rubric">Pair-wise spatial statistics</p>
 <div class="pst-scrollable-table-container"><table class="autosummary longtable table autosummary">
 <tbody>
 <tr class="row-odd"><td><p><a class="reference internal" href="generated/muspan.spatial_statistics.average_nearest_neighbour_index.html#muspan.spatial_statistics.average_nearest_neighbour_index" title="muspan.spatial_statistics.average_nearest_neighbour_index"><code class="xref py py-obj docutils literal notranslate"><span class="pre">average_nearest_neighbour_index</span></code></a></p></td>
@@ -595,6 +598,21 @@ document.write(`
 </tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="generated/muspan.spatial_statistics.weighted_pair_correlation_function.html#muspan.spatial_statistics.weighted_pair_correlation_function" title="muspan.spatial_statistics.weighted_pair_correlation_function"><code class="xref py py-obj docutils literal notranslate"><span class="pre">weighted_pair_correlation_function</span></code></a></p></td>
 <td><p>Calculate the weighted pair correlation function between population_A and population_B.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="rubric">Network-based pair-wise spatial statistics</p>
+<div class="pst-scrollable-table-container"><table class="autosummary longtable table autosummary">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/muspan.spatial_statistics.network_cross_pair_correlation_function.html#muspan.spatial_statistics.network_cross_pair_correlation_function" title="muspan.spatial_statistics.network_cross_pair_correlation_function"><code class="xref py py-obj docutils literal notranslate"><span class="pre">network_cross_pair_correlation_function</span></code></a></p></td>
+<td><p>Compute the network-based pair correlation function (netPCF) or cross-pair correlation function (cross-netPCF) for populations of nodes embedded in a spatial network.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/muspan.spatial_statistics.network_weighted_pair_correlation_function.html#muspan.spatial_statistics.network_weighted_pair_correlation_function" title="muspan.spatial_statistics.network_weighted_pair_correlation_function"><code class="xref py py-obj docutils literal notranslate"><span class="pre">network_weighted_pair_correlation_function</span></code></a></p></td>
+<td><p>Compute the weighted network-based pair correlation function (weighted-netPCF) between a reference population of nodes and a population of nodes with continuous marks.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/muspan.spatial_statistics.network_dual_weighted_pair_correlation_function.html#muspan.spatial_statistics.network_dual_weighted_pair_correlation_function" title="muspan.spatial_statistics.network_dual_weighted_pair_correlation_function"><code class="xref py py-obj docutils literal notranslate"><span class="pre">network_dual_weighted_pair_correlation_function</span></code></a></p></td>
+<td><p>Compute the dual-weighted network-based pair correlation function (dual-weighted netPCF) between two populations of nodes with continuous marks.</p></td>
 </tr>
 </tbody>
 </table>
