@@ -43,7 +43,7 @@
 
     <script src="../_static/jquery.js?v=5d32c60e"></script>
     <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-    <script src="../_static/documentation_options.js?v=a823da16"></script>
+    <script src="../_static/documentation_options.js?v=96647119"></script>
     <script src="../_static/doctools.js?v=9bcbadda"></script>
     <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
@@ -67,7 +67,7 @@
     <script>
         DOCUMENTATION_OPTIONS.theme_version = '0.15.4';
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://docs.muspan.co.uk/version_switcher.json';
-        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '1.2.5';
+        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '1.3.0';
         DOCUMENTATION_OPTIONS.show_version_warning_banner = false;
         </script>
     <script src="../_static/carousel_autoplay.js?v=a4b85356"></script>
@@ -622,7 +622,7 @@ label shuffling to generate a null distribution and computing the standard effec
 <dd class="field-even"><dl class="simple">
 <dt><strong>SES</strong><span class="classifier">ndarray</span></dt><dd><p>The standardized effect size matrix. Ordering of labels is the same as unique_labels_following_query.</p>
 </dd>
-<dt><strong>A</strong><span class="classifier">ndarray</span></dt><dd><p>The p-value matrix. Ordering of labels is the same as unique_labels_following_query.</p>
+<dt><strong>A</strong><span class="classifier">ndarray</span></dt><dd><p>The standardized effect size matrix filtered by p-value &lt; alpha. Ordering of labels is the same as unique_labels_following_query.</p>
 </dd>
 <dt><strong>unique_labels_following_query</strong><span class="classifier">ndarray</span></dt><dd><p>The unique labels considered after applying the query.</p>
 </dd>

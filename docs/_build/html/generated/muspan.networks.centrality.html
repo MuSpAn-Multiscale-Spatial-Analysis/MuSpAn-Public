@@ -43,7 +43,7 @@
 
     <script src="../_static/jquery.js?v=5d32c60e"></script>
     <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-    <script src="../_static/documentation_options.js?v=a823da16"></script>
+    <script src="../_static/documentation_options.js?v=96647119"></script>
     <script src="../_static/doctools.js?v=9bcbadda"></script>
     <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
@@ -67,7 +67,7 @@
     <script>
         DOCUMENTATION_OPTIONS.theme_version = '0.15.4';
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://docs.muspan.co.uk/version_switcher.json';
-        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '1.2.5';
+        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '1.3.0';
         DOCUMENTATION_OPTIONS.show_version_warning_banner = false;
         </script>
     <script src="../_static/carousel_autoplay.js?v=a4b85356"></script>
@@ -582,7 +582,8 @@ document.write(`
 <dl class="py function">
 <dt class="sig sig-object py" id="muspan.networks.centrality">
 <span class="sig-name descname"><span class="pre">centrality</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">domain</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">network_name</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'default_network'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">edge_weight_name</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'Distance'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">method</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'betweenness'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">method_kwargs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">{}</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">add_as_label_to_objects</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">new_label_name</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">label_cmap</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'plasma'</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#muspan.networks.centrality" title="Link to this definition">#</a></dt>
-<dd><p>Calculate centrality measures for a given network within a domain and optionally add the results as labels to objects. Centrality measures quantify the importance of nodes in a graph. Implemented centrality measures are:</p>
+<dd><p>Calculate centrality measures for a given network within a domain and optionally add the results as labels to objects.
+Centrality measures quantify the importance of nodes in a graph. Implemented centrality measures are:</p>
 <ul class="simple">
 <li><p><strong>Betweenness Centrality</strong>: The fraction of shortest paths that pass through a node, indicating its role as a bridge.</p></li>
 <li><p><strong>Closeness Centrality</strong>: The inverse of the average shortest path distance to all other nodes, measuring efficiency in reaching others.</p></li>
@@ -599,7 +600,7 @@ document.write(`
 </dd>
 <dt><strong>edge_weight_name</strong><span class="classifier">str, optional</span></dt><dd><p>The name of the edge attribute to use as weight (default is ‘Distance’).</p>
 </dd>
-<dt><strong>method</strong><span class="classifier">str, optional</span></dt><dd><p>The centrality measure to calculate. Options are ‘katz’, ‘betweeness’, ‘closeness’, ‘laplacian’, ‘eigenvector’, ‘harmonic’ (default is ‘betweeness’).</p>
+<dt><strong>method</strong><span class="classifier">str, optional</span></dt><dd><p>The centrality measure to calculate. Options are ‘katz’, ‘betweenness’, ‘closeness’, ‘laplacian’, ‘eigenvector’, ‘harmonic’ (default is ‘betweenness’).</p>
 </dd>
 <dt><strong>method_kwargs</strong><span class="classifier">dict, optional</span></dt><dd><p>Additional keyword arguments to pass to the centrality calculation function (default is an empty dictionary).</p>
 </dd>
@@ -632,8 +633,28 @@ document.write(`
 <p>The <em class="xref py py-obj">method_kwargs</em> are the arguments for the NetworkX centrality functions. For example, for <em class="xref py py-obj">katz_centrality</em>, you might include <em class="xref py py-obj">alpha</em> and <em class="xref py py-obj">beta</em> as shown in the example below.</p>
 <p>For all available centrality parameters information <a class="reference external" href="https://networkx.org/documentation/stable/reference/algorithms/centrality.html">found here</a>.</p>
 <p class="rubric">Examples</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">method_kwargs</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">alpha</span><span class="o">=</span><span class="mf">0.1</span><span class="p">,</span><span class="n">beta</span><span class="o">=</span><span class="mf">1.0</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">centrality</span><span class="p">(</span><span class="n">domain</span><span class="p">,</span> <span class="n">network_name</span><span class="o">=</span><span class="s1">&#39;my_network&#39;</span><span class="p">,</span> <span class="n">method</span><span class="o">=</span><span class="s1">&#39;katz&#39;</span><span class="p">,</span> <span class="n">method_kwargs</span><span class="o">=</span><span class="n">method_kwargs</span><span class="p">)</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">muspan</span> <span class="k">as</span> <span class="nn">ms</span>
+
+<span class="c1"># load example domain</span>
+<span class="n">example_domain</span> <span class="o">=</span> <span class="n">ms</span><span class="o">.</span><span class="n">datasets</span><span class="o">.</span><span class="n">load_example_domain</span><span class="p">(</span><span class="s1">&#39;Synthetic-Points-Aggregation&#39;</span><span class="p">)</span>
+
+<span class="c1"># generate a network modelling cell-cell contact</span>
+<span class="n">ms</span><span class="o">.</span><span class="n">networks</span><span class="o">.</span><span class="n">generate_network</span><span class="p">(</span><span class="n">example_domain</span><span class="p">,</span>
+                            <span class="n">network_name</span><span class="o">=</span><span class="s1">&#39;contact network&#39;</span><span class="p">,</span>
+                            <span class="n">network_type</span><span class="o">=</span><span class="s1">&#39;delaunay&#39;</span><span class="p">,</span>
+                            <span class="n">max_edge_distance</span><span class="o">=</span><span class="mi">100</span><span class="p">)</span>
+
+<span class="c1"># compute a centrality</span>
+<span class="n">cent_dict</span> <span class="o">=</span> <span class="n">ms</span><span class="o">.</span><span class="n">networks</span><span class="o">.</span><span class="n">centrality</span><span class="p">(</span><span class="n">example_domain</span><span class="p">,</span>
+                                        <span class="n">network_name</span><span class="o">=</span><span class="s1">&#39;contact network&#39;</span><span class="p">,</span>
+                                        <span class="n">method</span><span class="o">=</span><span class="s1">&#39;betweenness&#39;</span><span class="p">,</span>
+                                        <span class="n">add_as_label_to_objects</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+                                        <span class="n">new_label_name</span><span class="o">=</span><span class="s1">&#39;betweenness centrality&#39;</span><span class="p">)</span>
+
+<span class="c1"># visualise the centralities as labels</span>
+<span class="n">ms</span><span class="o">.</span><span class="n">visualise</span><span class="o">.</span><span class="n">visualise_network</span><span class="p">(</span><span class="n">example_domain</span><span class="p">,</span>
+                            <span class="n">network_name</span><span class="o">=</span><span class="s1">&#39;contact network&#39;</span><span class="p">,</span>
+                            <span class="n">visualise_kwargs</span><span class="o">=</span><span class="nb">dict</span><span class="p">(</span><span class="n">color_by</span><span class="o">=</span><span class="s1">&#39;betweenness centrality&#39;</span><span class="p">))</span>
 </pre></div>
 </div>
 </dd></dl>

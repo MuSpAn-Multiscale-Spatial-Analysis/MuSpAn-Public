@@ -44,7 +44,7 @@
 
     <script src="../../_static/jquery.js?v=5d32c60e"></script>
     <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-    <script src="../../_static/documentation_options.js?v=a823da16"></script>
+    <script src="../../_static/documentation_options.js?v=96647119"></script>
     <script src="../../_static/doctools.js?v=9bcbadda"></script>
     <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
@@ -70,7 +70,7 @@
     <script>
         DOCUMENTATION_OPTIONS.theme_version = '0.15.4';
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://docs.muspan.co.uk/version_switcher.json';
-        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '1.2.5';
+        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '1.3.0';
         DOCUMENTATION_OPTIONS.show_version_warning_banner = false;
         </script>
     <script src="../../_static/carousel_autoplay.js?v=a4b85356"></script>
@@ -555,12 +555,12 @@ document.write(`
 <p>To run this script, please download the accomanpying MuSpAn domains and metadata from the <a class="reference external" href="https://doi.org/10.5281/zenodo.17176282">accompanying Zenodo repository</a>. Once downloaded, extract the zip files locally.</p>
 <p>The relevent downloads for this script are:</p>
 <ul class="simple">
-<li><p>domains_for_figs_2_to_6/ad_bottom_region_1.muspan</p></li>
-<li><p>domains_for_figs_2_to_6/ad_top_region_1.muspan</p></li>
-<li><p>domains_for_figs_2_to_6/ad_bottom_region_2.muspan</p></li>
-<li><p>domains_for_figs_2_to_6/ad_top_region_2.muspan</p></li>
-<li><p>/misc_checkpoint_data/colormap_for_cells_clean_short.pkl</p></li>
-<li><p>/misc_checkpoint_data/pcf_results_dict_clean_short.pkl</p></li>
+<li><p>domains_for_figs_2_to_6/Ad_bottom_region_1.muspan</p></li>
+<li><p>domains_for_figs_2_to_6/Ad_top_region_1.muspan</p></li>
+<li><p>domains_for_figs_2_to_6/Ad_bottom_region_2.muspan</p></li>
+<li><p>domains_for_figs_2_to_6/Ad_top_region_2.muspan</p></li>
+<li><p>misc_checkpoint_data/colormap_for_cells_clean_short.pkl</p></li>
+<li><p>misc_checkpoint_data/pcf_results_dict_clean_short.pkl</p></li>
 <li><p>misc_checkpoint_data/list_of_fib_spatial_vectors_clean.pkl</p></li>
 </ul>
 <p>Please make sure you edit the path variable to your extracted folder location: <code class="docutils literal notranslate"><span class="pre">path_to_local_zenodo_download_file</span></code></p>
@@ -590,7 +590,7 @@ document.write(`
 <span class="n">sns</span><span class="o">.</span><span class="n">set_style</span><span class="p">(</span><span class="s1">&#39;ticks&#39;</span><span class="p">)</span>
 <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">seed</span><span class="p">(</span><span class="mi">42</span><span class="p">)</span>  <span class="c1"># Set random seed for reproducibility</span>
 
-<span class="c1">## EDIT THE LINE FOLLOWING LINE ##</span>
+<span class="c1">## EDIT THE FOLLOWING LINE ##</span>
 <span class="n">path_to_local_zenodo_download_file</span> <span class="o">=</span> <span class="s1">&#39;some_path_to_your_local_copy_of_zenodo_download&#39;</span>
 
 <span class="c1"># Load muspan files</span>
@@ -1501,7 +1501,7 @@ Distance matrices: []
 <span class="n">number_of_clusters</span> <span class="o">=</span> <span class="mi">4</span>
 
 <span class="c1"># Perform neighbourhood enrichment analysis</span>
-<span class="n">neighbourhood_enrichment_matrix</span><span class="p">,</span> <span class="n">consistent_global_labels</span><span class="p">,</span> <span class="n">unique_cluster_labels</span><span class="p">,</span> <span class="n">observation_matrix</span> <span class="o">=</span> <span class="n">ms</span><span class="o">.</span><span class="n">networks</span><span class="o">.</span><span class="n">cluster_neighbourhoods</span><span class="p">(</span>
+<span class="n">neighbourhood_enrichment_matrix</span><span class="p">,</span> <span class="n">consistent_global_labels</span><span class="p">,</span> <span class="n">unique_cluster_labels</span><span class="p">,</span> <span class="n">observation_matrix</span><span class="p">,</span><span class="n">all_cluster_labels</span> <span class="o">=</span> <span class="n">ms</span><span class="o">.</span><span class="n">networks</span><span class="o">.</span><span class="n">cluster_neighbourhoods</span><span class="p">(</span>
     <span class="n">list_of_pcs</span><span class="p">,</span>  <span class="c1"># List of loaded domain objects</span>
     <span class="n">this_label_name</span><span class="p">,</span>  <span class="c1"># Label name for clustering</span>
     <span class="n">populations_to_analyse</span><span class="o">=</span><span class="p">(</span><span class="s1">&#39;collection&#39;</span><span class="p">,</span> <span class="s1">&#39;Cell boundaries&#39;</span><span class="p">),</span>  <span class="c1"># Specify populations to analyze</span>
@@ -1518,7 +1518,7 @@ Distance matrices: []
     <span class="n">cluster_method</span><span class="o">=</span><span class="s1">&#39;kmeans&#39;</span><span class="p">,</span>  <span class="c1"># Clustering method to use</span>
     <span class="n">cluster_parameters</span><span class="o">=</span><span class="p">{</span><span class="s1">&#39;n_clusters&#39;</span><span class="p">:</span> <span class="n">number_of_clusters</span><span class="p">},</span>  <span class="c1"># Parameters for clustering</span>
     <span class="n">neighbourhood_enrichment_as</span><span class="o">=</span><span class="s1">&#39;zscore&#39;</span><span class="p">,</span>  <span class="c1"># Method for neighbourhood enrichment calculation</span>
-    <span class="n">return_observation_matrix</span><span class="o">=</span><span class="kc">True</span>  <span class="c1"># Whether to return the observation matrix</span>
+    <span class="n">return_observation_matrix_and_labels</span><span class="o">=</span><span class="kc">True</span>  <span class="c1"># Whether to return the observation matrix</span>
 <span class="p">)</span>
 <br/></pre></div>
 </div>
@@ -2348,7 +2348,7 @@ Processed ../temp_domains/Ad_bottom_region_2.muspan for CAF4 and Regulatory T Ce
 <span class="n">target_cells_pcf</span> <span class="o">+=</span> <span class="n">focus_cells</span>
 
 <span class="c1"># Load the pair correlation function results from a file</span>
-<span class="n">pcf_path</span> <span class="o">=</span> <span class="n">path_to_local_zenodo_download_file</span> <span class="o">+</span> <span class="s1">&#39;/misc_checkpoint_data/pcf_results_dict_clean.pkl&#39;</span>
+<span class="n">pcf_path</span> <span class="o">=</span> <span class="n">path_to_local_zenodo_download_file</span> <span class="o">+</span> <span class="s1">&#39;/misc_checkpoint_data/pcf_results_dict_clean_short.pkl&#39;</span>
 <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">pcf_path</span><span class="p">,</span> <span class="s1">&#39;rb&#39;</span><span class="p">)</span> <span class="k">as</span> <span class="n">file</span><span class="p">:</span>
     <span class="n">pcf_results_dict</span> <span class="o">=</span> <span class="n">pickle</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="n">file</span><span class="p">)</span>
 

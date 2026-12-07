@@ -48,6 +48,11 @@ The MuSpAn datasets module provides example datasets as MuSpAn domains for testi
          :scale: 15%
          :align: center
      - A synthetic dataset of points with different spatial architectures in a square region. The points have labels 'Celltype' with four categories: 'A', 'B', 'C', 'D'.  Points with labels 'A' and 'B' form small regular annulus structures. Points in label 'C' form a large circle structure. Points in label 'D' are randomly distributed (poisson point process).
+   * - Synthetic-Points-Spiral
+     - .. image:: images/Synth-Spiral.png
+         :scale: 15%
+         :align: center
+     - A synthetic dataset of points distributed according to a Poisson point process within a spiral-shaped region. The domain has 4 separate labels: two categorical and two continuous. The categorical markers, 'Random marker (categorical)' and 'Periodic marker (categorical)', take values from three categories ('A', 'B', and 'C'), exhibiting random and periodic patterns along the spiral, respectively. Similarly, the continuous markers, 'Random marker (continuous)' and 'Periodic marker (continuous)', exhibit random and periodic variation along the spiral, respectively.
    * - Xenium-Healthy-Colon
      - .. image:: images/Xenium.png
          :scale: 15%
